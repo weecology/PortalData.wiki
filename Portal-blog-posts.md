@@ -25,7 +25,7 @@ Posts can go up anytime in your chosen week (Monday-Friday, not just on the date
 * 12/25 - 
 * New Year Post?
 
-Idea Pool
+### Idea Pool
 
  Jim Brown - confirmed
 
