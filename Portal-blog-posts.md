@@ -1,12 +1,12 @@
-Posts can go up anytime in your chosen week (Monday-Friday, not just on the date listed). Feel free to write your post early and use the blog scheduler to have it post automatically in your chosen week.
+Posts can go up anytime in your chosen week (Monday-Friday, not just on the date listed). Feel free to write your post early and use the blog scheduler to have it post automatically in your chosen week. Remember to file your post in the 40th anniversary category.
 
 * 7/26 - Announcement
 * 8/2 - Portal at ESA
-* 8/9 - K-rat placentas
+* 8/9 - K-rat placentas (Jess Dudley)
 * 8/18 - Desert greenup
 * 8/25 - Phenocam
-* 8/28 - Ellen (Stephan/Stephanie)
-* 9/4 - Joan
+* 8/28 - Stephan/Stephanie (Ellen)
+* 9/4 - Insect Collection (Joan) 
 * 9/11 - Morgan
 * 9/18 - Summer plant census
 * 9/25 - 
@@ -24,3 +24,39 @@ Posts can go up anytime in your chosen week (Monday-Friday, not just on the date
 * 12/18 - 
 * 12/25 - 
 * New Year Post?
+
+Idea Pool
+
+ Jim Brown - confirmed
+
+ Tom Valone - confirmed
+
+ Pacifica Sommers - confirmed
+
+ Jess Martin - received
+
+ Metadnabarcoding (Ellen - confirmed)
+
+ Forecasting
+
+ Vouchering
+
+ Rodent community change (Erica - need to ask)
+
+ External collaborators (Morgan)
+
+ Old Man Song (Glenda/Danny - need to ask)
+
+ What does it take to push data out the door in a month?
+
+ How do people use our data? (overview of papers citing the Data Papers)
+
+ Portal and Data Carpentry
+
+ My favorite Portal species: me, others?
+
+ Scientific impact of Portal - the papers. What they were about (topics change through time), citations, publication rates, etc?
+
+ Scientific impact of Portal - the people. Who worked there, where did they all end up?
+
+ PortalR
