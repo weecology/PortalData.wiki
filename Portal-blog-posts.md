@@ -11,7 +11,7 @@ Posts can go up anytime in your chosen week (Monday-Friday, not just on the date
 * 9/18 - Summer plant census
 * 9/25 - 
 * 10/2 - 
-* 10/9 -
+* 10/9 - re-creating old pictures (Erica)
 * 10/16 - 
 * 10/23 - 
 * 10/30 - 
