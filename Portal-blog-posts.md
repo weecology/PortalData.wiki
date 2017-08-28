@@ -1,5 +1,10 @@
 Posts can go up anytime in your chosen week (Monday-Friday, not just on the date listed). Feel free to write your post early and use the blog scheduler to have it post automatically in your chosen week.
 
+* 7/26 - Announcement
+* 8/2 - Portal at ESA
+* 8/9 - K-rat placentas
+* 8/18 - Desert greenup
+* 8/25 - Phenocam
 * 8/28 - Ellen (Stephan/Stephanie)
 * 9/4 - Joan
 * 9/11 - Morgan
