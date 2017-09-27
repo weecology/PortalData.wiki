@@ -7,9 +7,9 @@ Posts can go up anytime in your chosen week (Monday-Friday, not just on the date
 * 8/25 - Phenocam
 * 8/28 - Stephan/Stephanie (Ellen)
 * 9/4 - Insect Collection (Joan) 
-* 9/11 - Morgan
-* 9/18 - Summer plant census
-* 9/25 - 
+* 9/11 - hurricane
+* 9/18 - Morgan (Hurricane post)
+* 9/25 - Summer plant census
 * 10/2 - 
 * 10/9 - re-creating old pictures (Erica)
 * 10/16 - 
