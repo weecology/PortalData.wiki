@@ -9,10 +9,10 @@ Posts can go up anytime in your chosen week (Monday-Friday, not just on the date
 * 9/4 - Insect Collection (Joan) 
 * 9/11 - hurricane
 * 9/18 - Morgan (Hurricane post)
-* 9/25 - Summer plant census
+* 9/25 - Summer plant census (Glenda)
 * 10/2 - re-creating old pictures (Erica)
 * 10/9 - 
-* 10/16 - rodent community change (Erica)
+* 10/16 - 
 * 10/23 - 
 * 10/30 - 
 * 11/6 - 
@@ -39,11 +39,9 @@ Posts can go up anytime in your chosen week (Monday-Friday, not just on the date
 
  Forecasting
 
- Vouchering
+ Vouchering (Ellen?)
 
- Rodent community change (Erica)
-
- Effect of plot switch on rodents (Erica - later, after I write the paper...)
+ Rodent community change (Erica - need to ask)
 
  External collaborators (Morgan)
 
@@ -62,3 +60,5 @@ Posts can go up anytime in your chosen week (Monday-Friday, not just on the date
  Scientific impact of Portal - the people. Who worked there, where did they all end up?
 
  PortalR
+
+Years with high abundance of individual plant species (poppies, rumex)
