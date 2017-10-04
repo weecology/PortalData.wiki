@@ -11,7 +11,7 @@ Posts can go up anytime in your chosen week (Monday-Friday, not just on the date
 * 9/18 - Morgan (Hurricane post)
 * 9/25 - Summer plant census (Glenda)
 * 10/2 - re-creating old pictures (Erica)
-* 10/9 - 
+* 10/9 - Weather Station (Glenda)
 * 10/16 - 
 * 10/23 - 
 * 10/30 - 
