@@ -12,7 +12,7 @@ Posts can go up anytime in your chosen week (Monday-Friday, not just on the date
 * 9/25 - Summer plant census
 * 10/2 - re-creating old pictures (Erica)
 * 10/9 - 
-* 10/16 - 
+* 10/16 - rodent community change (Erica)
 * 10/23 - 
 * 10/30 - 
 * 11/6 - 
@@ -41,7 +41,9 @@ Posts can go up anytime in your chosen week (Monday-Friday, not just on the date
 
  Vouchering
 
- Rodent community change (Erica - need to ask)
+ Rodent community change (Erica)
+
+ Effect of plot switch on rodents (Erica - later, after I write the paper...)
 
  External collaborators (Morgan)
 
