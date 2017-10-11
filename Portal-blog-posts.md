@@ -15,7 +15,7 @@ Posts can go up anytime in your chosen week (Monday-Friday, not just on the date
 * 10/16 - Weather Station (Glenda)
 * 10/23 - 
 * 10/30 - 
-* 11/6 - 
+* 11/6 - Portal Song (Danny)
 * 11/13 - 
 * 11/20 - 
 * 11/27 -
@@ -28,8 +28,6 @@ Posts can go up anytime in your chosen week (Monday-Friday, not just on the date
 ### Idea Pool
 
  Jim Brown - confirmed
-
- Tom Valone - confirmed
 
  Pacifica Sommers - confirmed
 
@@ -44,8 +42,6 @@ Posts can go up anytime in your chosen week (Monday-Friday, not just on the date
  Rodent community change (Erica - need to ask)
 
  External collaborators (Morgan)
-
- Old Man Song (Glenda/Danny - need to ask)
 
  What does it take to push data out the door in a month?
 
