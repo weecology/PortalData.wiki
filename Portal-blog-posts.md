@@ -13,8 +13,8 @@ Posts can go up anytime in your chosen week (Monday-Friday, not just on the date
 * 10/2 - re-creating old pictures (Erica)
 * 10/9 - Tom
 * 10/16 - Weather Station (Glenda)
-* 10/23 - How do people use our data? (morgan)
-* 10/30 - 
+* 10/23 - My Favorite Species (Morgan)
+* 10/30 - How do people use our data? (morgan)
 * 11/6 - Portal Song (Danny)
 * 11/13 - 
 * 11/20 - External Collaborators (Morgan)
