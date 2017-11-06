@@ -1,4 +1,4 @@
-Please keep a record, including your name and dates, of anything relevant you may have done at the site (newest records on top). If you've done something on the [To Do list](https://github.com/weecology/lab-wiki/wiki/Portal-Site-To-Do), remove it from there and put it here.
+Please keep a record, including your name and dates, of anything relevant you may have done at the site (newest records on top). If you've done something on the [To Do list](https://github.com/weecology/PortalData/wiki/Portal-Site-To-Do), remove it from there and put it here.
 
 - (5/28/17) 12:15 pm Rain gauges tested (EKB)
   First round: 4.5 mm: old: 3 tips, new: 5 tips
