@@ -20,7 +20,7 @@ Posts can go up anytime in your chosen week (Monday-Friday, not just on the date
 * 11/20 - External Collaborators (Morgan)
 * 11/27 - Rodent community change (Erica)
 * 12/4 - Scientific Impact of Portal (Morgan)
-* 12/11 - What does it take to push data out the door in a month? (Renata?)
+* 12/11 - What does it take to push data out the door in a month? (Renata)
 * 12/18 - PortalR (Hao)
 * 12/25 - Jim Brown
 * 1/1 - Happy New Year from Portal, cool pictures
